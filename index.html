@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-box">
+    <form id="registroForm">
+      <h2 class="titulo-animado">Formulario</h2>
+
+      <div class="campo">
+        <label class="etiqueta-animada" for="usuario">Nombre: </label>
+        <input type="text" id="usuario" name="usuario" placeholder="Ej. Juan Pérez" required>
+      </div>
+
+      <div class="campo">
+        <label class="etiqueta-animada" for="email">Correo: </label>
+        <input type="text" id="email" name="email" placeholder="Ej. correo@dominio.com" required>
+      </div>
+
+      <div class="campo">
+        <label class="etiqueta-animada" for="clave">Contraseña:</label>
+        <input type="password" id="clave" name="clave" placeholder="Mínimo 8 caracteres" required>
+      </div>
+
+      <button type="submit"> Registrarse </button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

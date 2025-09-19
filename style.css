@@ -1,0 +1,85 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Verdana, sans-serif;
+}
+
+.form-box {
+  background: #fff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Animación rebote una sola vez */
+@keyframes bounce {
+  0%   { transform: translateY(-100px); opacity: 0; }
+  50%  { transform: translateY(20px); opacity: 1; }
+  70%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.titulo-animado {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 22px;
+  animation: bounce 1s ease forwards;
+}
+
+.etiqueta-animada {
+  font-size: 14px;
+  color: #444;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  animation: bounce 1s ease forwards;
+  animation-delay: 0.3s; /* empieza después del título */
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* Botón también hace un rebote suave al cargar */
+button {
+  animation: bounce 1s ease forwards;
+  animation-delay: 0.6s;
+}
+
+button:hover {
+  background: #1e7e34;
+  transform: scale(1.05);
+}
